@@ -133,25 +133,3 @@ At the top of `chain_reaction_lan.py` you can tweak:
 
 Board size and layout scale automatically — changing `ROWS`/`COLS` just works.
 
----
-
-## 🐛 Known Issues & Troubleshooting
-
-| Problem | Fix |
-|---|---|
-| `X Error: BadLength (RenderAddGlyphs)` on Linux | The font `Courier New` triggers an Xlib bug on some systems. This build uses `DejaVu Sans Mono` to avoid it. |
-| `OSError: [Errno 98] Address already in use` | Run `fuser -k 55555/tcp` to free the port, or the game will auto-fallback to 55556–55564. |
-| Game window too large / too small | The layout auto-scales to your screen. Minimum supported resolution is roughly 800×600. |
-| Can't connect on LAN | Ensure both machines are on the same network and no firewall is blocking port 55555. |
-
----
-
-## 📜 License
-
-MIT License — free to use, modify, and distribute.
-
----
-
-## 🙏 Credits
-
-Inspired by the classic **Chain Reaction** mobile game. Built with Python and `tkinter`.
